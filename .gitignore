@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+.venv/
+
+# Backend
+*.db
+*.db-journal
+*.db-wal
+*.log
+llm_coach_cache.json
+server.log
+
+# Dataset generated files
+datasets/landmarks/*.npz
+datasets/models/*.pkl
+datasets/models/*.json
+datasets/videos/*.mp4
+
+# ESP32 build outputs
+edge_esp32cam/build/
+
+# APK
+*.apk
+
+# Android
+android_app/.gradle/
+android_app/build/
+android_app/local.properties
+
+# v2rayN (not part of project)
+v2rayN-windows-64-SelfContained/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Certificates
+*.pem
+
+# Generated reports
+*.docx

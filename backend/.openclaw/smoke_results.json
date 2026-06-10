@@ -1,0 +1,164 @@
+[
+  {
+    "name": "health",
+    "method": "GET",
+    "path": "/health",
+    "code": 200,
+    "ok": true,
+    "ms": 75.4,
+    "note": ""
+  },
+  {
+    "name": "docs",
+    "method": "GET",
+    "path": "/docs",
+    "code": 200,
+    "ok": true,
+    "ms": 1.5,
+    "note": ""
+  },
+  {
+    "name": "openapi",
+    "method": "GET",
+    "path": "/openapi.json",
+    "code": 200,
+    "ok": true,
+    "ms": 3.8,
+    "note": ""
+  },
+  {
+    "name": "metrics",
+    "method": "GET",
+    "path": "/metrics",
+    "code": 200,
+    "ok": true,
+    "ms": 12.8,
+    "note": ""
+  },
+  {
+    "name": "register",
+    "method": "POST",
+    "path": "/api/v2/auth/register",
+    "code": 200,
+    "ok": true,
+    "ms": 279.9,
+    "note": ""
+  },
+  {
+    "name": "login",
+    "method": "POST",
+    "path": "/api/v2/auth/login",
+    "code": 200,
+    "ok": true,
+    "ms": 267.3,
+    "note": ""
+  },
+  {
+    "name": "profile",
+    "method": "GET",
+    "path": "/api/v2/auth/profile",
+    "code": 200,
+    "ok": true,
+    "ms": 27.0,
+    "note": ""
+  },
+  {
+    "name": "device_reg",
+    "method": "POST",
+    "path": "/api/v2/devices/register",
+    "code": 200,
+    "ok": true,
+    "ms": 19.7,
+    "note": ""
+  },
+  {
+    "name": "device_list",
+    "method": "GET",
+    "path": "/api/v2/devices",
+    "code": 200,
+    "ok": true,
+    "ms": 13.0,
+    "note": ""
+  },
+  {
+    "name": "plan_create",
+    "method": "POST",
+    "path": "/api/v2/plans",
+    "code": 200,
+    "ok": true,
+    "ms": 34.6,
+    "note": ""
+  },
+  {
+    "name": "plan_list",
+    "method": "GET",
+    "path": "/api/v2/plans",
+    "code": 200,
+    "ok": true,
+    "ms": 17.0,
+    "note": ""
+  },
+  {
+    "name": "stats_daily",
+    "method": "GET",
+    "path": "/api/v2/stats/daily",
+    "code": 200,
+    "ok": true,
+    "ms": 26.1,
+    "note": ""
+  },
+  {
+    "name": "stats_weekly",
+    "method": "GET",
+    "path": "/api/v2/stats/weekly",
+    "code": 200,
+    "ok": true,
+    "ms": 15.6,
+    "note": ""
+  },
+  {
+    "name": "sessions_hist",
+    "method": "GET",
+    "path": "/api/v2/sessions/history",
+    "code": 200,
+    "ok": true,
+    "ms": 17.7,
+    "note": ""
+  },
+  {
+    "name": "vision_infer",
+    "method": "POST",
+    "path": "/api/v2/vision/infer",
+    "code": 200,
+    "ok": true,
+    "ms": 31.1,
+    "note": ""
+  },
+  {
+    "name": "export_csv",
+    "method": "GET",
+    "path": "/api/v2/export/csv?type=sessions",
+    "code": 200,
+    "ok": true,
+    "ms": 3.8,
+    "note": ""
+  },
+  {
+    "name": "ws_push",
+    "method": "POST",
+    "path": "/api/v2/ws/push",
+    "code": 200,
+    "ok": true,
+    "ms": 1.8,
+    "note": ""
+  },
+  {
+    "name": "vision_infer_full",
+    "method": "POST",
+    "path": "/api/v2/vision/infer/full",
+    "code": 404,
+    "ok": false,
+    "ms": 23.0,
+    "note": "HTTPError"
+  }
+]
